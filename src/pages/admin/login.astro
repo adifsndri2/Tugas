@@ -11,7 +11,7 @@ if (Astro.request.method === 'POST') {
       sameSite: 'lax',
       path: '/',
       maxAge: 60 * 60 * 8,
-      secure: import.meta.env.PROD, // hapus baris ini bila produksi masih diakses lewat http
+      secure: import.meta.env.PROD,
     });
     return Astro.redirect('/admin');
   }
